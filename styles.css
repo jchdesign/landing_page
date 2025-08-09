@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Header Main Text */
+h1 {
+  font-size: 48px;
+  color: #F9FAF8;
+  font-weight: 900;
+}
+
+/* Information Header Text */
+h2 {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+}
+
+h2.quote-text {
+  font-weight: lighter;
+  font-style: italic;
+  color: #1F2937;
+}
+
+/* Header Logo Text */
+h3 {
+  font-size: 24px;
+  color: #F9FAF8;
+}
+
+p {
+  font-size: 18px;
+}
+
+/* Hero Secondary Text */
+p.hero-secondary {
+  color: #E5E7EB;
+}
+
+button {
+  background-color: #3992F6;
+}
+
+img.img-hero {
+  width: 300px;
+  height: 300px;
+}
+
+img.img-info {
+  height: 200px;
+  width: 200px;
+}
+
+.hero {
+  background-color: #1F2937;
+}
+
+.quote {
+  background-color: #E5E7EB;
+}
