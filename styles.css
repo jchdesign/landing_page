@@ -32,31 +32,137 @@ h3 {
 
 p {
   font-size: 18px;
+  font-weight: 200;
 }
 
 /* Hero Secondary Text */
-p.hero-secondary {
+p.secondary {
   color: #E5E7EB;
+}
+
+a {
+  cursor: pointer;
 }
 
 button {
   background-color: #3992F6;
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  color: #F9FAF8;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-img.img-hero {
-  width: 300px;
-  height: 300px;
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0px;
+}
+
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.img-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  background-color: grey;
+  color: #F9FAF8
 }
 
 img.img-info {
-  height: 200px;
-  width: 200px;
+  width: 100%;
+  aspect-ratio: 1;
+  border: solid 5px #3992F6;
+  border-radius: 20px;
 }
 
-.hero {
+#hero-section {
   background-color: #1F2937;
+  padding: 0 16rem;
+}
+
+.hero-container {
+  display: flex;
+  gap: 2rem;
+  padding: 64px 0;
+}
+
+.hero-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+  gap: 1rem;
 }
 
 .quote {
   background-color: #E5E7EB;
+}
+
+#random-info-section {
+  padding: 48px 20rem 96px;
+}
+
+.random-info-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.card-section {
+  display: flex;
+  gap: 2rem;
+}
+
+.card {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
+#quote-section {
+  padding: 96px 24rem;
+  background-color: #E5E7EB;
+}
+
+.quote-credit {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 1rem;
+}
+
+#cta-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 56px 16rem
+}
+
+.cta-container {
+  display: flex;
+  background-color: #3992F6;
+  flex: 1;
+  justify-content: space-between;
+  padding: 36px 8rem;
+  border-radius: 8px;
+}
+
+.btn-outline {
+  border: 3px solid #F9FAF8;
+}
+
+footer {
+  background-color: #1F2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  color: #F9FAF8;
 }
